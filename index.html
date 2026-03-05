@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineRadar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CineRadar</div>
+        <nav>
+            <ul>
+                <li onclick="buscarFilmes('popular')">Início</li>
+                <li onclick="buscarFilmes('now_playing')">Filmes</li>
+                <li onclick="buscarFilmes('popular')">Populares</li>
+                <li onclick="buscarFilmes('top_rated')">⭐ Top Avaliados</li>                
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container"> 
+        <div id="api-alerta" class="aviso-erro">
+            ⚠️ <strong>Aviso:</strong> Nossa conexão com a base de dados intergaláctica falhou. Estamos usando nossos rolos de filme reserva para você não ficar sem nada!
+        </div>
+
+        <h2 id="categoria-nome">Filmes Populares</h2>
+        
+        <div class="lista" id="lista-filmes"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
